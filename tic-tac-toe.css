@@ -1,0 +1,2 @@
+/* Optional board refinements; game-style.css contains the base board styles. */
+.cell:disabled{cursor:default;opacity:1}.cell.win{background:#57e2a025;border-color:#57e2a0;color:#78edb4}

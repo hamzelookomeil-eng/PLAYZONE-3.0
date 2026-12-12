@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <title>HACK THE SYSTEM | PLAYZONE 3.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="playzone-core.css"><link rel="stylesheet" href="game-style.css">
+  <script src="playzone-core.js" defer></script><script src="hack.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html">PLAY<span>ZONE</span><i>.</i></a><a class="btn btn-ghost" href="index.html">بازگشت به خانه</a></header>
+  <main class="game-shell">
+    <a class="back-link" href="index.html#games">← برگشت به مجموعه بازی‌ها</a>
+    <section class="game-panel">
+      <h1 class="game-title">HACK THE SYSTEM</h1>
+      <p class="game-sub">رمز چهاررقمی معما رو کشف کن. این یک چالش منطقی و کاملاً خیالیه!</p>
+      <div class="game-content">
+        <div class="score-line"><span>تلاش باقی‌مانده: <b id="remaining">8</b></span><span>مرحله: <b id="stage">1</b></span></div>
+        <div class="code-display" id="codeDisplay">••••</div>
+        <label for="codeInput" class="game-note">یک رمز چهاررقمی با رقم‌های غیرتکراری وارد کن:</label>
+        <input class="game-input" id="codeInput" type="text" inputmode="numeric" autocomplete="off" placeholder="مثلاً ۴۸۲۱" maxlength="4">
+        <div class="game-actions"><button class="btn btn-primary" id="submitBtn">بررسی کد</button><button class="btn btn-ghost" id="restartBtn">شروع دوباره</button></div>
+        <p class="game-message" id="message" aria-live="polite">برای شروع، یک رمز چهاررقمی حدس بزن.</p>
+        <div class="game-actions hint-actions">
+          <button class="btn btn-ghost" id="hint1">راهنمایی ۱</button>
+          <button class="btn btn-ghost" id="hint2">راهنمایی ۲</button>
+          <button class="btn btn-ghost" id="hint3">راهنمایی ۳</button>
+        </div>
+        <div class="result-box" id="hintBox" aria-live="polite">راهنمایی‌ها رو می‌تونی به ترتیب باز کنی. هر مرحله فقط یک بار قابل استفاده است.</div>
+        <div class="result-box" id="history">گزارش تلاش‌ها اینجا نمایش داده می‌شه.</div>
+        <p class="game-note">جای درست: رقم و موقعیت هر دو درست‌اند. جای اشتباه: رقم در رمز هست، اما موقعیتش فرق دارد.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

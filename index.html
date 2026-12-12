@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <title>PLAYZONE | دنیای بازی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="playzone-core.css"><link rel="stylesheet" href="style.css">
+  <script src="playzone-core.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">PLAY<span>ZONE</span><i>.</i></a>
+  <nav class="desktop-nav"><a class="active" href="index.html">خانه</a><a href="#games">بازی‌ها</a><a href="#profile">پروفایل</a><a href="#about">درباره ما</a></nav>
+  <div class="top-actions"><span class="online-pill"><b></b> آماده بازی</span><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button></div>
+</header>
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <div class="sidebar-head"><a class="brand" href="index.html">PLAY<span>ZONE</span><i>.</i></a><button class="close-btn" id="closeBtn" aria-label="بستن منو">×</button></div>
+  <div class="side-player"><div class="avatar" id="sideAvatar">P</div><div><strong id="sideName">بازیکن</strong><small>عضو PLAYZONE</small></div><span class="level-chip" id="sideLevel">LV 1</span></div>
+  <p class="side-label">منوی اصلی</p>
+  <a class="side-link active" href="index.html"><span>⌂</span> صفحه اصلی</a><a class="side-link" href="#games"><span>▦</span> همه بازی‌ها</a><a class="side-link" href="#profile"><span>◉</span> پروفایل و رکوردها</a>
+  <p class="side-label">بازی‌ها</p>
+  <a class="side-link" href="guess-number.html"><span>🔢</span> حدس عدد</a><a class="side-link" href="rps.html"><span>✊</span> سنگ کاغذ قیچی</a><a class="side-link" href="tic-tac-toe.html"><span>⭕</span> بازی دوز</a><a class="side-link" href="color-hunt.html"><span>🎨</span> شکار رنگ</a><a class="side-link" href="hack.html"><span>🔐</span> HACK THE SYSTEM</a>
+  <div class="sidebar-bottom"><span>PLAYZONE 3.0</span><small>PLAY • SCORE • LEVEL UP</small></div>
+</aside>
+<main>
+<section class="hero wrap">
+  <div class="hero-copy"><span class="eyebrow"><b></b> THE NEXT LEVEL OF FUN</span><h1>بازی کن؛<br><span>رکوردت رو</span> بشکن.</h1><p>پنج چالش متفاوت، یک دنیای رقابت. مهارتت رو محک بزن، امتیاز جمع کن و سطح خودت رو بالا ببر.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#games">شروع ماجراجویی <span>←</span></a><a class="btn btn-ghost" href="#profile">مشاهده پروفایل</a></div>
+    <div class="hero-meta"><div><strong>05</strong><small>بازی متنوع</small></div><div><strong>∞</strong><small>چالش تازه</small></div><div><strong>01</strong><small>هدف؛ رکورد بهتر</small></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-core"><span>PLAY</span><strong>ZONE</strong><small>GAME HUB</small></div><div class="float-icon fi-one">✦</div><div class="float-icon fi-two">⌘</div><div class="float-icon fi-three">◈</div><div class="art-caption">YOUR GAME<br><b>STARTS HERE</b></div></div>
+</section>
+<section class="wrap stats-strip" aria-label="آمار بازیکن">
+  <div class="stat-box"><span>امتیاز کل</span><strong id="totalScore">0</strong><small>POINTS</small></div>
+  <div class="stat-box"><span>سطح بازیکن</span><strong id="playerLevel">1</strong><small>LEVEL</small></div>
+  <div class="stat-box"><span>بازی‌های انجام‌شده</span><strong id="gamesPlayed">0</strong><small>ROUNDS</small></div>
+  <div class="stat-box"><span>دستاوردها</span><strong id="achievementCount">0</strong><small>BADGES</small></div>
+</section>
+<section class="wrap section" id="games">
+  <div class="section-head"><div><span class="eyebrow">CHOOSE YOUR CHALLENGE</span><h2>وقت بازیه<span>.</span></h2><p>یک بازی انتخاب کن و وارد رقابت شو.</p></div><span class="section-counter">05 <small>GAMES</small></span></div>
+  <div class="games-grid">
+    <article class="game-card"><div class="card-top"><span class="game-icon purple">01</span><span class="tag">تمرکز و منطق</span></div><h3>حدس عدد</h3><p>عدد مخفی رو پیدا کن و با حدس‌های کمتر امتیاز بیشتری بگیر.</p><a href="guess-number.html" class="card-link">شروع بازی <b>←</b></a></article>
+    <article class="game-card"><div class="card-top"><span class="game-icon blue">02</span><span class="tag">رقابت سریع</span></div><h3>سنگ کاغذ قیچی</h3><p>حرکتت رو انتخاب کن و در برابر کامپیوتر برنده شو.</p><a href="rps.html" class="card-link">شروع بازی <b>←</b></a></article>
+    <article class="game-card"><div class="card-top"><span class="game-icon pink">03</span><span class="tag">استراتژی</span></div><h3>بازی دوز</h3><p>سه علامت رو در یک ردیف قرار بده و حریف رو شکست بده.</p><a href="tic-tac-toe.html" class="card-link">شروع بازی <b>←</b></a></article>
+    <article class="game-card"><div class="card-top"><span class="game-icon orange">04</span><span class="tag">سرعت عمل</span></div><h3>شکار رنگ</h3><p>رنگ هدف رو سریع پیدا کن و امتیازهای پیاپی بگیر.</p><a href="color-hunt.html" class="card-link">شروع بازی <b>←</b></a></article>
+    <article class="game-card featured"><div class="card-top"><span class="game-icon green">05</span><span class="tag">چالش ویژه</span></div><h3>HACK THE SYSTEM</h3><p>رمزها رو کشف کن، معماها رو حل کن و مراحل رو پشت سر بگذار.</p><a href="hack.html" class="card-link">ورود به چالش <b>←</b></a></article>
+  </div>
+</section>
+<section class="wrap profile-section section" id="profile">
+  <div class="section-head"><div><span class="eyebrow">PLAYER CENTER</span><h2>پروفایل بازیکن<span>.</span></h2><p>پیشرفتت در PLAYZONE همین‌جا ثبت می‌شه.</p></div></div>
+  <div class="profile-layout">
+    <div class="profile-card"><div class="profile-main"><div class="avatar big" id="profileAvatar">P</div><div><span class="tag">PLAYER PROFILE</span><h3 id="profileName">بازیکن</h3><small id="profileLevelText">سطح ۱</small></div></div><label class="field-label" for="playerName">نام بازیکن</label><div class="name-edit"><input id="playerName" maxlength="18" placeholder="نامت رو بنویس"><button class="btn btn-primary" id="saveName">ذخیره</button></div><div class="xp-row"><span>پیشرفت سطح بعدی</span><b id="xpText">0 / 100 XP</b></div><div class="xp-track"><i id="xpBar"></i></div></div>
+    <div class="record-card"><h3>رکوردهای تو</h3><div id="recordsList" class="records-list"><p class="empty-state">هنوز رکوردی ثبت نشده. اولین بازی رو شروع کن!</p></div></div>
+  </div>
+  <div class="achievement-card"><div class="achievement-head"><div><h3>ویترین دستاوردها</h3><p>با بازی کردن نشان‌های جدید آزاد کن.</p></div><span id="badgeSummary">0 / 5</span></div><div class="badges-grid" id="badgesGrid"></div></div>
+</section>
+<section class="wrap about section" id="about"><span class="eyebrow">ABOUT PLAYZONE</span><h2>بیشتر از یک بازی؛<br><span>یک رقابت همیشگی.</span></h2><p>PLAYZONE یک مجموعه بازی مرورگریه که با HTML، CSS و JavaScript ساخته شده. امتیازها و پیشرفت بازیکن روی همین دستگاه ذخیره می‌شن.</p></section>
+</main>
+<footer class="footer"><a class="brand" href="index.html">PLAY<span>ZONE</span><i>.</i></a><span>ساخته‌شده برای عاشقان بازی و رقابت.</span><small>© PLAYZONE 3.0</small></footer>
+</body></html>
